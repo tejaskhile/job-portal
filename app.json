@@ -1,10 +1,10 @@
 {
   "expo": {
-    "name": "job-portal",
-    "slug": "job-portal",
+    "name": "Jobitis",
+    "slug": "jobitis",
+    "scheme": "Jobitis",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
